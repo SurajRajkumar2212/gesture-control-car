@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ROS 2 build folders (just in case)
+build/
+install/
+log/
+
+# Editor settings
+.vscode/
